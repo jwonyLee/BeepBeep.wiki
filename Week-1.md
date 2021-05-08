@@ -57,12 +57,11 @@
     <summary>2021-05-08(토)</summary>
 
 ### 어제 한 일
-- 
-- 
+- 프로젝트 세팅
+- 모음집 목록에서 사용할 `CollectionsListTableViewCell` 만드는 중
 
 ### 오늘 할 일
-- 
-- 
+- `CollectionsListTableViewCell` 완성하기
 
 </details>
 
