@@ -1,1 +1,2 @@
 - [Daliy Log - Week 1](Week-1)
+- [Daliy Log - Week 2](Week-2)
