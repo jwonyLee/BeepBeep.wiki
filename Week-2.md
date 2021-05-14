@@ -50,11 +50,11 @@
     <summary>2021-05-14(금)</summary>
 
 ### 어제 한 일
--
--
+- Realm 객체 모델링
+- Create, Update 테스트 코드 작성
 
 ### 오늘 할 일
-- 
+- 모음집 추가 화면
 -
 
 </details>
