@@ -11,5 +11,4 @@
 - [화면 설계서](https://www.figma.com/file/5HkvhM6goq84CuzJC5aUeS/?node-id=125%3A0)
 
 ### 📝 기록
-- [Daliy Log](Daily-Log)
 - [Troubleshooting](Troubleshooting)
