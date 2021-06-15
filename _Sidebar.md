@@ -7,4 +7,6 @@
 - [화면 설계서](https://www.figma.com/file/5HkvhM6goq84CuzJC5aUeS/?node-id=125%3A0)
 
 ### 📝 기록
-- [Troubleshooting](Troubleshooting)
+- Troubleshooting
+  - [RxSwift: UITextField.text의 변경을 감지하지 못할 때](https://jwonylee.tistory.com/153)
+  - [iOS: UIMenu 사용해보기](https://jwonylee.tistory.com/157)
